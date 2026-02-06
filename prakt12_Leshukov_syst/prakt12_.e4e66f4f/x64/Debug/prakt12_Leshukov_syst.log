@@ -1,0 +1,4 @@
+﻿  prakt12_Leshukov_syst.cpp
+C:\Users\Leshu\source\repos\prakt12_Leshukov_syst\prakt12_Leshukov_syst.cpp(41,23): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\Leshu\source\repos\prakt12_Leshukov_syst\prakt12_Leshukov_syst.cpp(63,1): warning C4715: Printer: значение возвращается не при всех путях выполнения
+  prakt12_Leshukov_syst.vcxproj -> C:\Users\Leshu\source\repos\prakt12_Leshukov_syst\x64\Debug\prakt12_Leshukov_syst.exe
